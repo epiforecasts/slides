@@ -2081,8 +2081,8 @@ display:block!important;
 <li>Rich type system, multiple dispatch</li>
 </ul>
 </section>
-<section id="dispatch-picks-the-likelihood" class="slide level2 center">
-<h2>Dispatch picks the likelihood</h2>
+<section id="likelihood-dispatch" class="slide level2 center">
+<h2>Likelihood dispatch</h2>
 <p>The <strong>types passed</strong> decide how the likelihood computed:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource julia number-lines code-with-copy"><code class="sourceCode julia"><span id="cb4-1"><a href></a><span class="co"># offspring distribution + observed chains</span></span>
 <span id="cb4-2"><a href></a><span class="fu">loglikelihood</span>(offspring_dist, chain_sizes)</span>
@@ -2119,6 +2119,9 @@ display:block!important;
 <p>An Ebola outbreak (Bundibugyo virus) is unfolding in DRC as we speak — and the analytics requests are arriving fast.</p>
 <div class="fragment">
 <p>The big change: coding with LLMs can speed up production of analyses.</p>
+</div>
+<div class="fragment">
+<p>Could LLMs make packages obsolete? Why build rigid tools when LLMs can <strong>generate custom code</strong> for each outbreak?</p>
 <aside class="notes">
 <ul>
 <li>Brackets the COVID-2020 opener: then it took us 2–3 weeks; the aim now is days.</li>
@@ -2138,8 +2141,8 @@ display:block!important;
 }</style></aside>
 </div>
 </section>
-<section id="a-live-example" class="slide level2 center">
-<h2>A live example</h2>
+<section id="example-current-analysis" class="slide level2 center">
+<h2>Example: current analysis</h2>
 <p>Most cases aren’t yet reported — <strong>how big is the outbreak really?</strong></p>
 <div class="fragment">
 <p>A single <strong>joint Bayesian model</strong> over the latent case count, fitting all the data streams together (exported cases, deaths, reported cases with ascertainment).</p>
@@ -2192,6 +2195,7 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section></section>
+<section>
 <section id="summary" class="title-slide slide level1 center">
 <h1>Summary</h1>
 <p>Outbreaks are happening all the time. Modelling them is powerful, but also but difficult and slow.</p>
@@ -2199,7 +2203,7 @@ display:block!important;
 <p>It needs to be <strong>timely, rigorous and collaborative</strong>. R packages help, but have fundamental limitations.</p>
 </div>
 <div class="fragment">
-<p>We currently pursue <strong>composability</strong> in Julia as our main strand for addressing these, whilst staying future-proof.</p>
+<p>We currently pursue <strong>composability</strong> in Julia as our main strand for addressing these while staying future-proof.</p>
 <aside class="notes">
 <ul>
 <li>Honest, non-overselling close — matches what landed well at MONID.</li>
@@ -2217,9 +2221,17 @@ display:block!important;
 }</style></aside>
 </div>
 </section>
-
+<section id="the-aims-remain" class="slide level2 center">
+<h2>The aims remain</h2>
+<ul>
+<li>Decentralise access to rigorous and state-of-the-art methodology</li>
+<li>Speed up predictable tasks</li>
+<li>Enable collaborative improvement of methods</li>
+</ul>
+</section></section>
 <section id="thank-you" class="title-slide slide level1 center">
 <h1>Thank you</h1>
+<p>Thanks to group members (epiforecasts), collaborators on the epiverse project and elsewhere.</p>
 <aside class="notes">
 <ul>
 <li>Acknowledgements: EpiForecasts past and present; Epiverse collaborators; Hugo Gruson + EMBL host group; UKHSA; collaborators on EpiBranch.jl.</li>
